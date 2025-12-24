@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotelia</title>
+    <link rel="icon" type="image/png" href="../image/travel-agency.png" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+  <body class="bg-gray-50">
+    <!-- Navigation -->
+
+    <!-- Updated Navigation with Cart Icon -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex items-center">
+            <img
+              src="../image/travel-agency.png"
+              alt="Hotelia"
+              class="w-10 h-10"
+            />
+            <span class="text-2xl font-bold text-[#003262]">Hotelia</span>
+          </div>
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="home.html"
+              class="text-[#003262] hover:text-[#0047AB] font-medium"
+              >Home</a
+            >
+            <a
+              href="hotels.html"
+              class="text-[#003262] hover:text-[#0047AB] font-medium"
+              >Hotels</a
+            >
+            <a
+              href="about.html"
+              class="text-[#003262] hover:text-[#0047AB] font-medium"
+              >About me</a
+            >
+            <a
+              href="#footer"
+              class="text-[#003262] hover:text-[#0047AB] font-medium"
+              >Contact</a
+            >
+          </div>
+          <div class="flex items-center space-x-4">
+            <!-- Cart Icon -->
+            <a
+              href="cart.html"
+              class="relative text-gray-700 hover:text-[#0047AB]"
+            >
+              <i class="fas fa-shopping-cart text-2xl"></i>
+              <span
+                id="cartCount"
+                class="absolute -top-2 -right-2 bg-[#0066FF] text-white text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold"
+                style="display: none"
+                >0</span
+              >
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section with Booking Form -->
+    <div
+      class="relative bg-[url('../image/background.jpg')] bg-cover bg-center h-screen text-white"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="text-center mb-12">
+          <h1 class="text-5xl font-bold mb-4">
+            Discover Egypt's Finest Hotels
+          </h1>
+          <p class="text-xl text-blue-100">
+            From the Pyramids to the Red Sea - Your Perfect Stay Awaits
+          </p>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="bg-white rounded-lg shadow-2xl p-8 max-w-5xl mx-auto">
+          <form class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2"
+                >Guests</label
+              >
+              <select
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900"
+              >
+                <option hidden selected>Guests number</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4+ Guests</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2"
+                >Check-in</label
+              >
+              <input
+                type="date"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2"
+                >Check-out</label
+              >
+              <input
+                type="date"
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900"
+              />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-2"
+                >Room Type</label
+              >
+              <select
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900"
+              >
+                <option hidden selected>Room type</option>
+                <option>Standard Room</option>
+                <option>Deluxe Room</option>
+                <option>Suite</option>
+                <option>Family Room</option>
+              </select>
+            </div>
+            <div class="flex items-end">
+              <button
+                type="submit"
+                class="w-full bg-[#0047AB] text-white py-3 rounded-lg font-semibold hover:bg-[#003072] transition-colors"
+              >
+                <i class="fas fa-search mr-2"></i>Search Hotels
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hotels Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="text-center mb-12">
+        <h2 class="text-4xl font-bold text-gray-900 mb-4">Featured Hotels</h2>
+        <p class="text-gray-600 text-lg">
+          Explore our handpicked selection of premium accommodations across
+          Egypt
+        </p>
+      </div>
+
+      <!-- Hotel Grid -->
+      <div id="hotelsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Hotels will be loaded dynamically from database -->
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-[#003262] text-white py-12 mt-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+          <div>
+            <div class="flex items-center mb-4">
+              <img src="../image/light.png" alt="Hotelia" class="w-10 h-10" />
+              <span class="text-2xl font-bold">Hotelia</span>
+            </div>
+            <p class="text-gray-300">
+              Your gateway to Egypt's finest accommodations
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold mb-4">Quick Links</h3>
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="#" class="hover:text-white">About Us</a></li>
+              <li><a href="#" class="hover:text-white">Hotels</a></li>
+              <li><a href="#" class="hover:text-white">Destinations</a></li>
+              <li><a href="#" class="hover:text-white">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold mb-4">Support</h3>
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="#" class="hover:text-white">Help Center</a></li>
+              <li><a href="#" class="hover:text-white">Terms of Service</a></li>
+              <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+              <li><a href="#" class="hover:text-white">FAQs</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-bold mb-4">Connect</h3>
+            <div class="flex space-x-4">
+              <a href="#" class="text-gray-300 hover:text-white text-xl"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="text-gray-300 hover:text-white text-xl"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-gray-300 hover:text-white text-xl"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-gray-300 hover:text-white text-xl"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 pt-8 text-center text-gray-300">
+          <p>&copy; 2024 EgyptStay. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="home.js"></script>
+    <script src="cart.js"></script>
+    <script>
+      function addToCart(id, name, location, price, image, rating) {
+        cart.addItem({
+          id: id,
+          name: name,
+          location: location,
+          price: price,
+          image: image,
+          rating: rating,
+          checkIn: "",
+          checkOut: "",
+          guests: 2,
+          roomType: "Standard Room",
+        });
+      }
+    </script>
+    <script src="search.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Get the date input elements
+        const checkInInput = document.querySelectorAll('input[type="date"]')[0];
+        const checkOutInput =
+          document.querySelectorAll('input[type="date"]')[1];
+
+        // Set minimum date to today for both inputs
+        const today = new Date().toISOString().split("T")[0];
+        checkInInput.min = today;
+        checkOutInput.min = today;
+
+        // Function to show custom alert
+        function showDateAlert(message) {
+          // Remove any existing alerts
+          const existingAlert = document.getElementById("dateAlert");
+          if (existingAlert) {
+            existingAlert.remove();
+          }
+
+          // Create alert element
+          const alertDiv = document.createElement("div");
+          alertDiv.id = "dateAlert";
+          alertDiv.className =
+            "p-4 mb-4 text-sm text-red-800 rounded-lg bg-red-50 border border-red-200 fixed top-20 left-1/2 transform -translate-x-1/2 z-50 shadow-lg animate-slide-down";
+          alertDiv.setAttribute("role", "alert");
+          alertDiv.innerHTML = `
+      <div class="flex items-center justify-between">
+        <div class="flex items-center">
+          <i class="fas fa-exclamation-circle mr-2 text-red-600"></i>
+          <span class="font-medium">Date Error!</span> ${message}
+        </div>
+        <button onclick="this.parentElement.parentElement.remove()" class="ml-4 text-red-800 hover:text-red-900">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+    `;
+
+          // Insert at the top of the body
+          document.body.insertBefore(alertDiv, document.body.firstChild);
+
+          // Auto-remove after 5 seconds
+          setTimeout(() => {
+            if (alertDiv.parentElement) {
+              alertDiv.style.opacity = "0";
+              alertDiv.style.transition = "opacity 0.3s";
+              setTimeout(() => alertDiv.remove(), 300);
+            }
+          }, 5000);
+        }
+
+        // When check-in date changes, update check-out minimum date
+        checkInInput.addEventListener("change", function () {
+          const checkInDate = this.value;
+
+          if (checkInDate) {
+            // Set checkout minimum to the day after check-in
+            const checkInDateObj = new Date(checkInDate);
+            checkInDateObj.setDate(checkInDateObj.getDate() + 1);
+            const minCheckOut = checkInDateObj.toISOString().split("T")[0];
+
+            checkOutInput.min = minCheckOut;
+
+            // If checkout is before or same as check-in, reset it
+            if (checkOutInput.value && checkOutInput.value <= checkInDate) {
+              checkOutInput.value = "";
+              showDateAlert(
+                "Check-out date must be after check-in date. Please select a valid date."
+              );
+            }
+          }
+        });
+
+        // When check-out date changes, validate it's after check-in
+        checkOutInput.addEventListener("change", function () {
+          const checkInDate = checkInInput.value;
+          const checkOutDate = this.value;
+
+          if (checkInDate && checkOutDate) {
+            if (checkOutDate <= checkInDate) {
+              this.value = "";
+              showDateAlert(
+                "Check-out date must be after check-in date. Please select a valid date."
+              );
+            }
+          }
+        });
+
+        // Form submission validation
+        const searchForm = document.querySelector("form");
+        if (searchForm) {
+          searchForm.addEventListener("submit", function (e) {
+            const checkInDate = checkInInput.value;
+            const checkOutDate = checkOutInput.value;
+
+            if (checkInDate && checkOutDate) {
+              if (checkOutDate <= checkInDate) {
+                e.preventDefault();
+                showDateAlert(
+                  "Check-out date must be after check-in date. Please correct the dates and try again."
+                );
+                return false;
+              }
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

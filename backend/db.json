@@ -1,0 +1,1181 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "shahd abdelrahman",
+      "email": "shahd.abdelrahman@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "ahmed abdelrahman",
+      "email": "ahmed.abdelrahman@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "bc29",
+      "name": "remo",
+      "email": "reem@gmail.com",
+      "phone": "01100000000",
+      "password": "123456"
+    },
+    {
+      "id": "9ebc",
+      "name": "shahd ahmed",
+      "email": "shahd.ahmed32143@gmail.com",
+      "phone": "01022337414",
+      "password": "Ss33820464"
+    },
+    {
+      "id": "b102",
+      "name": "shahd ahmed",
+      "email": "shahd.ahmed32143@gmail.com",
+      "phone": "01022337414",
+      "password": "Ss33820464"
+    },
+    {
+      "id": "83e9",
+      "name": "shahd ahmed",
+      "email": "shahd.ahmed32143@gmail.com",
+      "phone": "01022996835",
+      "password": "123456"
+    },
+    {
+      "id": "a0ed",
+      "name": "hana ahmed",
+      "email": "hana.ahmed32143@gmail.com",
+      "phone": "01022996835",
+      "password": "123456"
+    },
+    {
+      "id": "43fd",
+      "name": "maream",
+      "email": "maream.ahmed32143@gmail.com",
+      "phone": "01022996835",
+      "password": "123456"
+    },
+    {
+      "id": "c84f",
+      "name": "habiba",
+      "email": "habiba.ahmed32143@gmail.com",
+      "phone": "01022996835",
+      "password": "Ss33820464"
+    },
+    {
+      "id": "b7fb",
+      "name": "shahd",
+      "email": "shahd.ahmed32143@gmail.com",
+      "phone": "01022996835",
+      "password": "12345"
+    },
+    {
+      "id": "e620",
+      "name": "maream",
+      "email": "maream.ragab@gmail.com",
+      "phone": "01022337414",
+      "password": "1234"
+    },
+    {
+      "id": "700f",
+      "name": "maream",
+      "email": "maream.ragab@gmail.com",
+      "phone": "01022337414",
+      "password": "1234"
+    },
+    {
+      "id": "a74d",
+      "name": "habiba",
+      "email": "habiba.ahmed32143@gmail.com",
+      "phone": "01022337414",
+      "password": "Ss338"
+    },
+    {
+      "id": "c51a",
+      "name": "sh",
+      "email": "",
+      "phone": "",
+      "password": "",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "7a6f",
+      "name": "sh",
+      "email": "",
+      "phone": "",
+      "password": "",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "254e",
+      "name": "shahd",
+      "email": "shahd.ahmed32143@gmail.com",
+      "phone": "01022337414",
+      "password": "shahd"
+    },
+    {
+      "id": "196a",
+      "name": "42310188.shahd",
+      "email": "shahd.ahmed32143@gmail.com",
+      "phone": "01022337414",
+      "password": "ahmed"
+    },
+    {
+      "id": "9140",
+      "name": "hana",
+      "email": "youssef@gmail.com",
+      "phone": "01022337414",
+      "password": "fafa"
+    },
+    {
+      "id": "5f10",
+      "name": "hana",
+      "email": "youssef@gmail.com",
+      "phone": "01022337414",
+      "password": "fafa"
+    },
+    {
+      "id": "ba01",
+      "name": "hana",
+      "email": "youssef@gmail.com",
+      "phone": "01022337414",
+      "password": "fafa"
+    },
+    {
+      "id": "e5e0",
+      "name": "ahmed",
+      "email": "ahmed@gmail.com",
+      "phone": "01022337414",
+      "password": "shahd",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "e6e2",
+      "name": "Tanner Mcgee",
+      "email": "jojurox@mailinator.com",
+      "phone": "+1 (388) 921-7053",
+      "password": "Pa$$w0rd!",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "835d",
+      "name": "remo",
+      "email": "remo@gmail.com",
+      "phone": "+1 (836) 264-4447",
+      "password": "12345",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "c34f",
+      "name": "Brynne Chen",
+      "email": "cidoc@mailinator.com",
+      "phone": "+1 (516) 535-8059",
+      "password": "Pa$$w0rd!",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "7075",
+      "name": "arwa ahmed",
+      "email": "arwaahmed@gmail.com",
+      "phone": "112345656789",
+      "password": "123",
+      "adminAccessCode": ""
+    },
+    {
+      "id": "efd8",
+      "name": "ahmed ",
+      "email": "ahmed@gmail.com",
+      "phone": "+1 (836) 264-4447",
+      "password": "ahmed@123",
+      "adminAccessCode": ""
+    }
+  ],
+  "adminUsers": [
+    {
+      "id": "4e76",
+      "name": "habiba",
+      "email": "habiba.ahmed32143@gmail.com",
+      "phone": "01022996835",
+      "password": "123456",
+      "adminAccessCode": "123"
+    },
+    {
+      "id": "38f3",
+      "name": "ahmed",
+      "email": "ahmed@gmail.com",
+      "phone": "01022337414",
+      "password": "ahmed",
+      "adminAccessCode": "1234"
+    },
+    {
+      "id": "4c39",
+      "name": "hana",
+      "email": "youssef@gmail.com",
+      "phone": "01022337414",
+      "password": "hana",
+      "adminAccessCode": "hana"
+    },
+    {
+      "id": "71f3",
+      "name": "habiba",
+      "email": "habiba@gmail.com",
+      "phone": "+1 (836) 264-4447",
+      "password": "12345",
+      "adminAccessCode": "123"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "nile-luxury",
+      "name": "Nile Luxury Resort",
+      "location": "Corniche El Nil, Cairo, Egypt",
+      "shortLocation": "Cairo, Egypt",
+      "price": 1200,
+      "rating": 5,
+      "reviews": 248,
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200",
+      "description": "Experience the ultimate luxury on the banks of the majestic Nile River. Our five-star resort offers breathtaking views of the pyramids and combines modern elegance with authentic Egyptian hospitality.",
+      "amenities": [
+        {
+          "icon": "fa-swimming-pool",
+          "name": "Swimming Pool"
+        },
+        {
+          "icon": "fa-spa",
+          "name": "Spa & Wellness"
+        },
+        {
+          "icon": "fa-utensils",
+          "name": "Restaurant"
+        },
+        {
+          "icon": "fa-dumbbell",
+          "name": "Fitness Center"
+        },
+        {
+          "icon": "fa-wifi",
+          "name": "Free WiFi"
+        },
+        {
+          "icon": "fa-parking",
+          "name": "Free Parking"
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "description": "Perfect for solo travelers",
+          "price": 1200,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400",
+          "beds": "1 Single Bed",
+          "guests": 1,
+          "size": "25 m²"
+        },
+        {
+          "name": "Deluxe Room",
+          "description": "Comfortable stay for couples",
+          "price": 1500,
+          "image": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=400",
+          "beds": "1 Double Bed",
+          "guests": 2,
+          "size": "35 m²"
+        }
+      ],
+      "meals": [
+        {
+          "id": "full-board",
+          "name": "Full Board",
+          "subtitle": "All meals included",
+          "price": 85,
+          "available": true,
+          "icon": "fa-utensils",
+          "color": "#E4D00A",
+          "bgColor": "#F9F6C1",
+          "features": [
+            "Breakfast buffet",
+            "Lunch (3-course menu)",
+            "Dinner (4-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "half-board",
+          "name": "Half Board",
+          "subtitle": "Breakfast & dinner",
+          "price": 55,
+          "available": true,
+          "icon": "fa-coffee",
+          "color": "#C0C0C0",
+          "bgColor": "#F0F0F0",
+          "features": [
+            "Breakfast buffet",
+            "Dinner (3-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "breakfast-only",
+          "name": "Breakfast Only",
+          "subtitle": "Start your day right",
+          "price": 25,
+          "available": false,
+          "icon": "fa-bread-slice",
+          "color": "#CD7F32",
+          "bgColor": "#FFE2C4",
+          "features": [
+            "Full breakfast buffet",
+            "Fresh juices & beverages",
+            "Continental & Egyptian options"
+          ]
+        },
+        {
+          "id": "room-only",
+          "name": "Room Only",
+          "subtitle": "Accommodation without meals",
+          "price": 0,
+          "available": true,
+          "icon": "fa-bed",
+          "color": "#6B7280",
+          "bgColor": "#F3F4F6"
+        }
+      ]
+    },
+    {
+      "id": "red-sea",
+      "name": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "shortLocation": "Hurghada, Red Sea",
+      "price": 900,
+      "rating": 4,
+      "reviews": 186,
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "description": "Beachfront resort with world-class diving and crystal clear waters. Perfect for water sports enthusiasts and beach lovers.",
+      "amenities": [
+        {
+          "icon": "fa-swimming-pool",
+          "name": "Swimming Pool"
+        },
+        {
+          "icon": "fa-umbrella-beach",
+          "name": "Private Beach"
+        },
+        {
+          "icon": "fa-water",
+          "name": "Diving Center"
+        },
+        {
+          "icon": "fa-wifi",
+          "name": "Free WiFi"
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "description": "Comfortable room with garden view",
+          "price": 900,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400",
+          "beds": "2 Single Beds",
+          "guests": 2,
+          "size": "30 m²"
+        }
+      ],
+      "meals": [
+        {
+          "id": "full-board",
+          "name": "Full Board",
+          "subtitle": "All meals included",
+          "price": 85,
+          "available": true,
+          "icon": "fa-utensils",
+          "color": "#E4D00A",
+          "bgColor": "#F9F6C1",
+          "features": [
+            "Breakfast buffet",
+            "Lunch (3-course menu)",
+            "Dinner (4-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "half-board",
+          "name": "Half Board",
+          "subtitle": "Breakfast & dinner",
+          "price": 55,
+          "available": true,
+          "icon": "fa-coffee",
+          "color": "#C0C0C0",
+          "bgColor": "#F0F0F0",
+          "features": [
+            "Breakfast buffet",
+            "Dinner (3-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "breakfast-only",
+          "name": "Breakfast Only",
+          "subtitle": "Start your day right",
+          "price": 25,
+          "available": false,
+          "icon": "fa-bread-slice",
+          "color": "#CD7F32",
+          "bgColor": "#FFE2C4",
+          "features": [
+            "Full breakfast buffet",
+            "Fresh juices & beverages",
+            "Continental & Egyptian options"
+          ]
+        },
+        {
+          "id": "room-only",
+          "name": "Room Only",
+          "subtitle": "Accommodation without meals",
+          "price": 0,
+          "available": true,
+          "icon": "fa-bed",
+          "color": "#6B7280",
+          "bgColor": "#F3F4F6"
+        }
+      ]
+    },
+    {
+      "id": "alexandria-bay",
+      "name": "Alexandria Bay Hotel",
+      "location": "Alexandria, Mediterranean",
+      "shortLocation": "Alexandria, Mediterranean",
+      "price": 750,
+      "rating": 4,
+      "reviews": 142,
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200",
+      "description": "Modern hotel overlooking the Mediterranean with rich historical surroundings.",
+      "amenities": [
+        {
+          "icon": "fa-wifi",
+          "name": "Free WiFi"
+        },
+        {
+          "icon": "fa-utensils",
+          "name": "Restaurant"
+        },
+        {
+          "icon": "fa-swimming-pool",
+          "name": "Pool"
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "description": "Cozy room with city view",
+          "price": 750,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400",
+          "beds": "1 Double Bed",
+          "guests": 2,
+          "size": "28 m²"
+        }
+      ],
+      "meals": [
+        {
+          "id": "full-board",
+          "name": "Full Board",
+          "subtitle": "All meals included",
+          "price": 85,
+          "available": true,
+          "icon": "fa-utensils",
+          "color": "#E4D00A",
+          "bgColor": "#F9F6C1",
+          "features": [
+            "Breakfast buffet",
+            "Lunch (3-course menu)",
+            "Dinner (4-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "half-board",
+          "name": "Half Board",
+          "subtitle": "Breakfast & dinner",
+          "price": 55,
+          "available": true,
+          "icon": "fa-coffee",
+          "color": "#C0C0C0",
+          "bgColor": "#F0F0F0",
+          "features": [
+            "Breakfast buffet",
+            "Dinner (3-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "breakfast-only",
+          "name": "Breakfast Only",
+          "subtitle": "Start your day right",
+          "price": 25,
+          "available": false,
+          "icon": "fa-bread-slice",
+          "color": "#CD7F32",
+          "bgColor": "#FFE2C4",
+          "features": [
+            "Full breakfast buffet",
+            "Fresh juices & beverages",
+            "Continental & Egyptian options"
+          ]
+        },
+        {
+          "id": "room-only",
+          "name": "Room Only",
+          "subtitle": "Accommodation without meals",
+          "price": 0,
+          "available": true,
+          "icon": "fa-bed",
+          "color": "#6B7280",
+          "bgColor": "#F3F4F6"
+        }
+      ]
+    },
+    {
+      "id": "aswan-oasis",
+      "name": "Aswan Oasis Retreat",
+      "location": "Aswan, Upper Egypt",
+      "shortLocation": "Aswan, Upper Egypt",
+      "price": 850,
+      "rating": 5,
+      "reviews": 167,
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200",
+      "description": "Boutique hotel near ancient temples with Nile views and traditional hospitality.",
+      "amenities": [
+        {
+          "icon": "fa-swimming-pool",
+          "name": "Pool"
+        },
+        {
+          "icon": "fa-utensils",
+          "name": "Restaurant"
+        },
+        {
+          "icon": "fa-spa",
+          "name": "Spa"
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Standard Room",
+          "description": "Traditional décor with modern comfort",
+          "price": 850,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400",
+          "beds": "1 Queen Bed",
+          "guests": 2,
+          "size": "32 m²"
+        }
+      ],
+      "meals": [
+        {
+          "id": "full-board",
+          "name": "Full Board",
+          "subtitle": "All meals included",
+          "price": 85,
+          "available": true,
+          "icon": "fa-utensils",
+          "color": "#E4D00A",
+          "bgColor": "#F9F6C1",
+          "features": [
+            "Breakfast buffet",
+            "Lunch (3-course menu)",
+            "Dinner (4-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "half-board",
+          "name": "Half Board",
+          "subtitle": "Breakfast & dinner",
+          "price": 55,
+          "available": true,
+          "icon": "fa-coffee",
+          "color": "#C0C0C0",
+          "bgColor": "#F0F0F0",
+          "features": [
+            "Breakfast buffet",
+            "Dinner (3-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "breakfast-only",
+          "name": "Breakfast Only",
+          "subtitle": "Start your day right",
+          "price": 25,
+          "available": false,
+          "icon": "fa-bread-slice",
+          "color": "#CD7F32",
+          "bgColor": "#FFE2C4",
+          "features": [
+            "Full breakfast buffet",
+            "Fresh juices & beverages",
+            "Continental & Egyptian options"
+          ]
+        },
+        {
+          "id": "room-only",
+          "name": "Room Only",
+          "subtitle": "Accommodation without meals",
+          "price": 0,
+          "available": true,
+          "icon": "fa-bed",
+          "color": "#6B7280",
+          "bgColor": "#F3F4F6"
+        }
+      ]
+    },
+    {
+      "id": "luxor-valley",
+      "name": "Luxor Valley Resort",
+      "location": "Luxor, Upper Egypt",
+      "shortLocation": "Luxor, Upper Egypt",
+      "price": 1100,
+      "rating": 4.5,
+      "reviews": 203,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200",
+      "description": "Elegant resort steps away from the Valley of Kings and ancient wonders.",
+      "amenities": [
+        {
+          "icon": "fa-swimming-pool",
+          "name": "Pool"
+        },
+        {
+          "icon": "fa-spa",
+          "name": "Spa & Wellness"
+        },
+        {
+          "icon": "fa-utensils",
+          "name": "Restaurant"
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Family Room",
+          "description": "Comfortable room with pool view",
+          "price": 1100,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400",
+          "beds": "2 Single Beds",
+          "guests": 2,
+          "size": "30 m²"
+        }
+      ],
+      "meals": [
+        {
+          "id": "full-board",
+          "name": "Full Board",
+          "subtitle": "All meals included",
+          "price": 85,
+          "available": true,
+          "icon": "fa-utensils",
+          "color": "#E4D00A",
+          "bgColor": "#F9F6C1",
+          "features": [
+            "Breakfast buffet",
+            "Lunch (3-course menu)",
+            "Dinner (4-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "half-board",
+          "name": "Half Board",
+          "subtitle": "Breakfast & dinner",
+          "price": 55,
+          "available": true,
+          "icon": "fa-coffee",
+          "color": "#C0C0C0",
+          "bgColor": "#F0F0F0",
+          "features": [
+            "Breakfast buffet",
+            "Dinner (3-course menu)",
+            "Complimentary tea & coffee"
+          ]
+        },
+        {
+          "id": "breakfast-only",
+          "name": "Breakfast Only",
+          "subtitle": "Start your day right",
+          "price": 25,
+          "available": false,
+          "icon": "fa-bread-slice",
+          "color": "#CD7F32",
+          "bgColor": "#FFE2C4",
+          "features": [
+            "Full breakfast buffet",
+            "Fresh juices & beverages",
+            "Continental & Egyptian options"
+          ]
+        },
+        {
+          "id": "room-only",
+          "name": "Room Only",
+          "subtitle": "Accommodation without meals",
+          "price": 0,
+          "available": true,
+          "icon": "fa-bed",
+          "color": "#6B7280",
+          "bgColor": "#F3F4F6"
+        }
+      ]
+    },
+    {
+      "id": "sharm-paradise",
+      "name": "Sharm Paradise Beach",
+      "location": "Sharm El Sheikh, Sinai",
+      "shortLocation": "Sharm El Sheikh, Sinai",
+      "price": 950,
+      "rating": 4,
+      "reviews": 194,
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200",
+      "description": "All-inclusive beach resort with spectacular coral reefs and desert adventures.",
+      "amenities": [
+        {
+          "icon": "fa-swimming-pool",
+          "name": "Multiple Pools"
+        },
+        {
+          "icon": "fa-umbrella-beach",
+          "name": "Private Beach"
+        },
+        {
+          "icon": "fa-water",
+          "name": "Diving Center"
+        }
+      ],
+      "rooms": [
+        {
+          "name": "Deluxe Room",
+          "description": "All-inclusive comfort",
+          "price": 950,
+          "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400",
+          "beds": "2 Single Beds",
+          "guests": 2,
+          "size": "32 m²"
+        }
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1765012425272",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-678BM9406",
+      "firstName": "Kimberley",
+      "lastName": "Stokes",
+      "email": "cinykoruxy@mailinator.com",
+      "phone": "+1 (933) 419-2833",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Similique temporibus",
+      "bookingDate": "2025-12-06T09:13:45.272Z",
+      "status": "confirmed",
+      "hotelId": "alexandria-bay",
+      "hotelName": "Alexandria Bay Hotel",
+      "location": "Alexandria, Mediterranean",
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-12",
+      "checkOut": "2025-12-20",
+      "guests": 2,
+      "roomPrice": 750,
+      "mealPrice": 85,
+      "subtotal": 0,
+      "serviceFee": 0,
+      "tax": 0,
+      "totalAmount": 0
+    },
+    {
+      "id": "1765014405003",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-SXKYOQKAE",
+      "firstName": "MacKensie",
+      "lastName": "Duffy",
+      "email": "robyxa@mailinator.com",
+      "phone": "+1 (811) 192-8446",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Eveniet veritatis l",
+      "bookingDate": "2025-12-06T09:46:45.003Z",
+      "status": "confirmed",
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-12",
+      "checkOut": "2025-12-20",
+      "guests": 1,
+      "roomPrice": 900,
+      "mealPrice": 85,
+      "subtotal": 0,
+      "serviceFee": 0,
+      "tax": 0,
+      "totalAmount": 0
+    },
+    {
+      "id": "1765014685423",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-70GKMVBWM",
+      "firstName": "Ainsley",
+      "lastName": "Morin",
+      "email": "busineca@mailinator.com",
+      "phone": "+1 (437) 341-2538",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Dicta sed maxime ull",
+      "bookingDate": "2025-12-06T09:51:25.423Z",
+      "status": "confirmed",
+      "hotelId": "nile-luxury",
+      "hotelName": "Nile Luxury Resort",
+      "location": "Cairo, Egypt",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200",
+      "rating": 5,
+      "roomType": "Deluxe Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-06",
+      "checkOut": "2025-12-07",
+      "guests": 1,
+      "roomPrice": 1500,
+      "mealPrice": 55,
+      "subtotal": 0,
+      "serviceFee": 0,
+      "tax": 0,
+      "totalAmount": 0
+    },
+    {
+      "id": "1765015423511",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-XFK1GRAAZ",
+      "firstName": "Kessie",
+      "lastName": "Allen",
+      "email": "hagomal@mailinator.com",
+      "phone": "+1 (231) 969-7888",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Et aliquip labore qu",
+      "bookingDate": "2025-12-06T10:03:43.511Z",
+      "status": "confirmed",
+      "hotelId": "nile-luxury",
+      "hotelName": "Nile Luxury Resort",
+      "location": "Cairo, Egypt",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200",
+      "rating": 5,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-06",
+      "checkOut": "2025-12-08",
+      "guests": 2,
+      "roomPrice": 1200,
+      "mealPrice": 85,
+      "subtotal": 0,
+      "serviceFee": 0,
+      "tax": 0,
+      "totalAmount": 0
+    },
+    {
+      "id": "1765016170621",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-YMQTPB2K9",
+      "firstName": "Shafira",
+      "lastName": "Fuentes",
+      "email": "cake@mailinator.com",
+      "phone": "+1 (477) 706-4527",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Voluptate voluptate ",
+      "bookingDate": "2025-12-06T10:16:10.621Z",
+      "status": "confirmed",
+      "cancellationCode": null,
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-12",
+      "checkOut": "2025-12-20",
+      "guests": 2,
+      "roomPrice": 900,
+      "mealPrice": 85,
+      "subtotal": 0,
+      "serviceFee": 0,
+      "tax": 0,
+      "totalAmount": 0
+    },
+    {
+      "id": "1765017449591",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-XBFOGU6LJ",
+      "firstName": "Mannix",
+      "lastName": "Velez",
+      "email": "wudivedi@mailinator.com",
+      "phone": "+1 (424) 996-7243",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Consectetur vel vit",
+      "bookingDate": "2025-12-06T10:37:29.591Z",
+      "status": "confirmed",
+      "cancellationCode": null,
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-13",
+      "checkOut": "2025-12-20",
+      "guests": 1,
+      "roomPrice": 900,
+      "mealPrice": 55,
+      "subtotal": 0,
+      "serviceFee": 0,
+      "tax": 0,
+      "totalAmount": 0
+    },
+    {
+      "id": "1765019359486",
+      "userId": "1",
+      "confirmationNumber": "HTLA-2025-24WPB0056",
+      "firstName": "Shahd",
+      "lastName": "Gamal",
+      "email": "42310188.Shahd@acu.edu.eg",
+      "phone": "01022337414",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "",
+      "bookingDate": "2025-12-06T11:09:19.486Z",
+      "status": "confirmed",
+      "cancellationCode": null,
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-09",
+      "checkOut": "2025-12-22",
+      "guests": 2,
+      "roomPrice": 900,
+      "mealPrice": 55,
+      "subtotal": 12415,
+      "serviceFee": 50,
+      "tax": 1745,
+      "totalAmount": 14210
+    },
+    {
+      "id": "1765020482270",
+      "userId": "1",
+      "confirmationNumber": "HTLA-2025-9STLAI6A9",
+      "firstName": "Gavin",
+      "lastName": "Sparks",
+      "email": "hiwi@mailinator.com",
+      "phone": "+1 (474) 308-9467",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Qui ducimus proiden",
+      "bookingDate": "2025-12-06T11:28:02.270Z",
+      "status": "cancelled",
+      "cancellationCode": "CANCEL-20621704",
+      "hotelId": "sharm-paradise",
+      "hotelName": "Sharm Paradise Beach",
+      "location": "Sharm El Sheikh, Sinai",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200",
+      "rating": 4,
+      "roomType": "Deluxe Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-08",
+      "checkOut": "2025-12-16",
+      "guests": 2,
+      "roomPrice": 950,
+      "mealPrice": 0,
+      "subtotal": 7600,
+      "serviceFee": 50,
+      "tax": 1071,
+      "totalAmount": 8721,
+      "cancellationDate": "2025-12-06T11:30:21.704Z",
+      "cancellationReason": "Cancelled by user"
+    },
+    {
+      "id": "1765020684272",
+      "userId": "1",
+      "confirmationNumber": "HTLA-2025-SLQDD5JOS",
+      "firstName": "Dorothy",
+      "lastName": "Duffy",
+      "email": "todety@mailinator.com",
+      "phone": "+1 (737) 746-8172",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Consequuntur quis vo",
+      "bookingDate": "2025-12-06T11:31:24.272Z",
+      "status": "confirmed",
+      "cancellationCode": null,
+      "hotelId": "luxor-valley",
+      "hotelName": "Luxor Valley Resort",
+      "location": "Luxor, Upper Egypt",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200",
+      "rating": 4.5,
+      "roomType": "Family Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-08",
+      "checkOut": "2025-12-17",
+      "guests": 2,
+      "roomPrice": 1100,
+      "mealPrice": 55,
+      "subtotal": 10395,
+      "serviceFee": 50,
+      "tax": 1462,
+      "totalAmount": 11907
+    },
+    {
+      "id": "1765020939700",
+      "userId": "1",
+      "confirmationNumber": "HTLA-2025-IZ6BM4PEY",
+      "firstName": "Linda",
+      "lastName": "Galloway",
+      "email": "luwapalulu@mailinator.com",
+      "phone": "+1 (759) 918-1803",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Ipsa ea nemo obcaec",
+      "bookingDate": "2025-12-06T11:35:39.700Z",
+      "status": "cancelled",
+      "cancellationCode": "CANCEL-20951931",
+      "hotelId": "aswan-oasis",
+      "hotelName": "Aswan Oasis Retreat",
+      "location": "Aswan, Upper Egypt",
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1200",
+      "rating": 5,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-15",
+      "checkOut": "2025-12-22",
+      "guests": 2,
+      "roomPrice": 850,
+      "mealPrice": 85,
+      "subtotal": 6545,
+      "serviceFee": 50,
+      "tax": 923,
+      "totalAmount": 7518,
+      "cancellationDate": "2025-12-06T11:35:51.931Z",
+      "cancellationReason": "Cancelled by user"
+    },
+    {
+      "id": "1765136749525",
+      "userId": "1",
+      "confirmationNumber": "HTLA-2025-8RJAFKIUT",
+      "firstName": "Ferris",
+      "lastName": "Pruitt",
+      "email": "gujefapyz@mailinator.com",
+      "phone": "+1 (598) 104-6919",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Atque et adipisicing",
+      "bookingDate": "2025-12-07T19:45:49.525Z",
+      "status": "cancelled",
+      "cancellationCode": "CANCEL-36771555",
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-08",
+      "checkOut": "2025-12-16",
+      "guests": 2,
+      "roomPrice": 900,
+      "mealPrice": 85,
+      "subtotal": 7880,
+      "serviceFee": 50,
+      "tax": 1110,
+      "totalAmount": 9040,
+      "cancellationDate": "2025-12-07T19:46:11.555Z",
+      "cancellationReason": "Cancelled by user"
+    },
+    {
+      "id": "1765439515192",
+      "userId": "7075",
+      "confirmationNumber": "HTLA-2025-CESC7NQMI",
+      "firstName": "Sopoline",
+      "lastName": "Lester",
+      "email": "kynox@mailinator.com",
+      "phone": "+1 (331) 925-9138",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Quasi est enim et qu",
+      "bookingDate": "2025-12-11T07:51:55.192Z",
+      "status": "confirmed",
+      "cancellationCode": null,
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-11",
+      "checkOut": "2025-12-31",
+      "guests": 2,
+      "roomPrice": 900,
+      "mealPrice": 85,
+      "subtotal": 19700,
+      "serviceFee": 50,
+      "tax": 2765,
+      "totalAmount": 22515
+    },
+    {
+      "id": "1766562841507",
+      "userId": "835d",
+      "confirmationNumber": "HTLA-2025-5FBVRA2ZI",
+      "firstName": "Katell",
+      "lastName": "Bass",
+      "email": "kohyzaji@mailinator.com",
+      "phone": "+1 (898) 298-6757",
+      "address": "",
+      "city": "",
+      "paymentMethod": "card",
+      "specialRequests": "Tenetur asperiores i",
+      "bookingDate": "2025-12-24T07:54:01.507Z",
+      "status": "cancelled",
+      "cancellationCode": "CANCEL-62849139",
+      "hotelId": "red-sea",
+      "hotelName": "Red Sea Paradise",
+      "location": "Hurghada, Red Sea",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200",
+      "rating": 4,
+      "roomType": "Standard Room",
+      "mealOption": "Room Only",
+      "checkIn": "2025-12-25",
+      "checkOut": "2025-12-31",
+      "guests": 1,
+      "roomPrice": 900,
+      "mealPrice": 55,
+      "subtotal": 5730,
+      "serviceFee": 50,
+      "tax": 809,
+      "totalAmount": 6589,
+      "cancellationDate": "2025-12-24T07:54:09.139Z",
+      "cancellationReason": "Cancelled by user"
+    }
+  ]
+}
